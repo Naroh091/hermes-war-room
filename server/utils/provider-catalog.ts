@@ -32,7 +32,7 @@ export const BUILTIN_PROVIDER_CATALOG: ProviderCatalogEntry[] = [
     id: 'minimax',
     label: 'MiniMax',
     model_id: 'MiniMax-M3',
-    model_ids: ['MiniMax-M3', 'MiniMax-M2.7'],
+    model_ids: ['MiniMax-M3', 'MiniMax-M4', 'MiniMax-M2.7'],
     models: [
       {
         model_id: 'MiniMax-M3',
@@ -45,6 +45,18 @@ export const BUILTIN_PROVIDER_CATALOG: ProviderCatalogEntry[] = [
         },
         input_modalities: ['text', 'image', 'video'],
         thinking: ['adaptive', 'disabled']
+      },
+      {
+        model_id: 'MiniMax-M4',
+        context_window: 1000000,
+        pricing_usd_per_million_tokens: {
+          input: 0.8,
+          output: 3.1,
+          cache_read: 0.05,
+          cache_write: null
+        },
+        input_modalities: ['text', 'image', 'video'],
+        thinking: ['adaptive']
       },
       {
         model_id: 'MiniMax-M2.7',
